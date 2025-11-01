@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  color: #facc15;
+  background-image: url('/heroback.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  font-style: 'Oswald';
+}
+.move-down {
+  display: flex;
+  justify-content: center;
+  
+  animation: bounce2 2s infinite;
+  
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(6px); }
+  25%,75% { transform: translateY(-6px); }
+  50% { transform: translateY(-12px); }
+}
+@keyframes bounce2 {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-15px);
+  }
+  60% {
+    transform: translateY(-7px);
+  }
+}
+.hero h1 {
+  font-size: r;
+  margin-top: 15px;
+  color: #ffd21f;
+}
+
+.hero h1 span {
+  color: rgb(255, 255, 255);
+  font-size:3rem;
+  font-family: 'Poppins'
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 20px auto;
+  font-size: 1rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+.hero-btn {
+  background-color:#facc15;
+  color: black;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 8px 25px rgba(255, 225, 0, 0.3);
+  cursor: pointer;
+  margin-top: 10px;
+  animation: bounce 2s infinite;
+}
+
+.hero-btn:hover {
+  background-color: #b69d31;
+}
+
+.slots {
+  color: #facc15;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    padding: 70px 15px;
+  }
+
+  .hero h1 {
+    font-size: 2.7rem;
+    font-style: 'Poppins';
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  .hero-btn {
+    width: 90%;
+    font-size: 1rem;
+  }
+}

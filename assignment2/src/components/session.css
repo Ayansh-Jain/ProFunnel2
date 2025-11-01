@@ -1,0 +1,156 @@
+.strategy-session {
+  text-align: center;
+  padding: 60px 20px;
+  background:#272102;
+
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color:#ffffff;
+  margin-bottom: 10px;
+}
+
+.title span {
+  color: #facc15;
+}
+
+.subtitle {
+  color: #ffffff;
+  max-width: 600px;
+  font-size: 1.2rem;
+  margin: 0 auto 40px;
+  line-height: 1.5;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  margin-bottom: 40px;
+}
+
+.card {
+  position: relative;
+  background: linear-gradient(135deg,#6f6565,#dabd95);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 25px 20px;
+  width: 100%;
+  max-width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 24px rgba(255, 170, 0, 0.1);
+}
+
+.card h3 {
+  margin-top: 15px;
+  font-size: 1.4rem;
+  color: #facc15;
+}
+
+.card p {
+  color: #ffffff;
+  font-size: 1.2rem;
+  margin-top: 8px;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(6px); }
+  25%,75% { transform: translateY(-6px); }
+  50% { transform: translateY(-12px); }
+}
+.icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  font-size: 22px;
+  color: white;
+}
+
+.icon.green { background: linear-gradient(135deg, #34d399, #10b981); }
+.icon.blue { background: linear-gradient(135deg, #60a5fa, #3b82f6); }
+.icon.pink { background: linear-gradient(135deg, #f472b6, #ec4899); }
+.icon.purple { background: linear-gradient(135deg, #c084fc, #a855f7); }
+
+.checkmark {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  color: #22c55e;
+  background: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+}
+
+.cta-button {
+  background: #facc15;
+  border: none;
+  border-radius: 50px;
+  padding: 16px 40px;
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(255, 225, 0, 0.3);
+  animation: bounce 0.5s infinite;
+}
+
+.cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(255, 230, 0, 0.4);
+}
+
+.cta-button span {
+  font-weight: 700;
+}
+
+/* ✨ Entry Animations */
+.animate-up {
+  animation: fadeUp 0.7s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeUp {
+  from {
+    transform: translateY(25px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    max-width: 90%;
+  }
+
+  .cta-button {
+    width: 100%;
+    max-width: 340px;
+    padding: 14px 20px;
+    font-size: 1.2rem;
+  }
+}

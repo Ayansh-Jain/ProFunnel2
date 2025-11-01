@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+.strategy-section {
+  padding: 80px 20px;
+  background:#EAD59C;
+  overflow: hidden;
+}
+
+.strategy-container {
+  max-width: 1150px;
+  margin: auto;
+  text-align: center;
+}
+
+.strategy-heading {
+  color: #272102;
+  font-size: 2.7rem;
+  font-weight: 900;
+  font-style: "Poppins", sans-serif;
+  line-height: 1.4;
+  margin-bottom: 50px;
+}
+
+.strategy-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+}
+
+.strategy-checklist {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  min-width: 300px;
+}
+
+.check-item {
+  background: #272102;
+  border-radius: 12px;
+  padding: 18px 20px;
+  text-align: left;
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  box-shadow: 0 4px 12px rgba(255, 200, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.check-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(255, 238, 0, 0.2);
+}
+
+.strategy-image {
+  flex: 1;
+  text-align: center;
+  margin-right:0.5vw;
+}
+
+.strategy-image img {
+  width: 100%;
+  height: auto;
+
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.cta-container {
+  text-align: center;
+}
+
+.cta-glow-btn {
+  background:#facc15;
+  color: #000000;
+  border: none;
+  padding: 18px 32px;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(255, 230, 0, 0.4);
+  animation: bounce 0.5s infinite;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(6px); }
+  25%,75% { transform: translateY(-6px); }
+  50% { transform: translateY(-12px); }
+}
+
+.cta-glow-btn:hover {
+  background:#facc15;
+  box-shadow: 0 0 30px rgba(255, 221, 0, 0.5);
+}
+
+/* ============================= */
+/* ✅ Responsive Design */
+/* ============================= */
+
+@media (max-width: 900px) {
+  .strategy-content {
+    flex-direction: column-reverse;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .strategy-checklist {
+    grid-template-columns: 1fr;
+  }
+
+  .strategy-heading {
+    font-size: 1.rem;
+    margin-bottom: 35px;
+  }
+
+  .cta-glow-btn {
+    width: 90%;
+    padding: 16px 20px;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .strategy-section {
+    padding: 60px 15px;
+  }
+
+  .strategy-heading {
+    font-size: 2.5rem;
+    font-weight: 900;
+  }
+
+  .check-item {
+    font-size: 1.3rem;
+    padding: 14px 9px;
+  }
+
+  .cta-glow-btn {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 1.2rem;
+  }
+}

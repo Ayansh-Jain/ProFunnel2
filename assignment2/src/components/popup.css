@@ -1,0 +1,90 @@
+/* 🌟 Main Popup Container */
+.popup-container {
+  position: fixed;
+  bottom: 10px;
+  justify-self: center;
+  z-index: 9999;
+}
+
+/* 💎 Inner Box */
+.popup-inner {
+  background: #272102;;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid rgba(250, 204, 21, 0.3);
+  border-radius: 20px;
+  padding: 1rem 1rem;
+  width: 60vw;
+  box-shadow: 0 0 30px rgba(250, 204, 21, 0.3);
+  text-align: center;
+  color: #fff;
+}
+
+/* ✨ Glow Animation */
+
+
+/* 🔸 Title */
+.popup-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #facc15;
+  margin-bottom: 0.6rem;
+}
+
+/* 🪄 Text */
+.popup-text {
+  color: #ddd;
+  font-size: 0.95rem;
+  margin-bottom: 1.3rem;
+  line-height: 1.5;
+}
+
+.popup-text span {
+  color: #facc15;
+  font-weight: 600;
+}
+
+/* ⚡ Button */
+.popup-btn {
+  background: #facc15;
+  color: #000;
+  font-weight: 700;
+  padding: 0.9rem 1.5rem;
+  border: none;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(250, 204, 21, 0.4);
+}
+
+.popup-btn:hover {
+  background: #ffea80;
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px rgba(250, 204, 21, 0.7);
+}
+
+/* 📱 Responsive Styles */
+@media (max-width: 768px) {
+ .popup-inner{
+  width: 90vw;
+ }
+
+  .popup-title {
+    font-size: 0.7rem;
+  }
+
+  .popup-text {
+    font-size: 0.9rem;
+  }
+
+  .popup-btn {
+    width: 70%;
+    font-size: 0.5rem;
+  }
+}
+@media (max-width: 600px) {
+  .popup-container {
+    
+  }
+}
